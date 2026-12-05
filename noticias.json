@@ -1,44 +1,56 @@
 {
-  "atualizado": "2026-12-04T17:33+00:00",
+  "atualizado": "2026-12-05T17:36+00:00",
   "tributario": [
+    {
+      "titulo": "10 imposto de jogos",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JWUg2S09zWmh0dzVWa2hHaGxNMlp6bEVFc2ZvTlBsNmJhSmxJNEloeDhob1N5VFZ6S3FvVTY4ZG5raXJIYVVJTkVMVXNraTE4eDVfZkE4cE10ZnR2MUdXaGRPNy1LYTFpbnNZUkhPSkFPbUk3bGc?oc=5",
+      "fonte": "wwj.pm.ce.gov.br",
+      "data": "2026-12-05T05:30:08+00:00"
+    },
+    {
+      "titulo": "STF invalida regras do Espírito Santo que restringiam benefícios de ICMS a produtos locais",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFItM29UVE11S042aWdmdjQyVFNKdm5tc0MwbEowLU9zZXUzYWRoRm5tWXVYNjZsc3R1dks1UDlUTmxyRjRQMi1GdXA1QzF3V0tNXzZ3V0IydFUyQ2FPeVllbzExUW40QUUweVRkSFZBTjVVS3lHeDY2SDVXdGFZQnY5cnRMWDN6OVBQV1JfenZDblczN1JPMGU4TlZOYlRQLUxvRFJfb0VsRmU0dmZuNHo3VFVYSEc0eGIwUV93d3VTUjdUb1BJUHZySmcxdw?oc=5",
+      "fonte": "STF",
+      "data": "2026-12-04T23:27:00+00:00"
+    },
+    {
+      "titulo": "Imposto Seletivo: entenda o que muda em 2027",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2Y5LW1qMXRCNlFoR0p5M0tvbTBycjZBeUMyV2dmWUxkZUJaMGV2TzNkbHdpdHBiLUdtNEJ5MTlXSzV5LU16bUdUXzJ3WGUzMGhQNlZBRWE3Z0dFTUFfY1NwMzhXanpuaTRCUjl0T1g3dGdsZm9BalRKX2RlWWd4dThURXFLQWZ2c1h1dV95cHhCR09SbDBfRGJvVkNIN2pkTTZiRFFKTQ?oc=5",
+      "fonte": "Senado Federal",
+      "data": "2026-12-04T23:07:00+00:00"
+    },
+    {
+      "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObjFCT1dVaW1UcWMwWG1oZWFCZ1NncVg2N3RnUGNZUVZQNklpc1RzX3A2NkNPbG9KbVpKTGZQNjV6cXBCTV90U3JsRnNvcDZsZUdwSEdWUExGTmpFTEV3TTd0YlZnSUJxUGQ5TEFrVEFSY3c0VUg3T0NlOHlReFBuMUR1Vk9FUDB1c1ktZkZ2QTVveVRhOEg2SGwzV0g0QUhPNm1jV3RYbU9YbmdIVzNFM1VsZU1oRUhhODU0by1rSmx6ZzN6dlZkdFd2NjFkQkF5MUNOYXN2S3NoZ3kzQUJJ?oc=5",
+      "fonte": "Receita Federal",
+      "data": "2026-12-04T20:55:59+00:00"
+    },
+    {
+      "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1pfUVpKR1hfV3dNd29LbTJHSUk2cDVUVGdUT0tCVFplNjFKU3ZFSEZvREhDYXRWZUdEb0NtdVVfaFJiWlRQVDJ2TmI3Z0VQbUo0UktsTFJib0Q0X0ZrQ09yRktwVHBWYzZ1TjBuLW02UldqaDlDZHhSVDl4RUpBelM2ZVNZWVpDREtMYk96TTM2T0lHV05KLW0xbFBEVllFQ3lWeHFMVjFGSnRkamdyRmNlQkdTN3ZSUmRaOHVOMHdENER1Rkgw?oc=5",
+      "fonte": "Senado Federal",
+      "data": "2026-12-04T19:45:25+00:00"
+    },
     {
       "titulo": "Governo do Estado abre período de regularização de ICMS devido por empresas do Simples Nacional em aquisições interestaduais",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTi1IWGhaYU8wNlc3ZkFGY2dlR2MxRjdRZ0hXSDdQLWNMdzBJZUJlNWwtMzE5bnpaLXVfa3VESjhiQWhnT2U2N21aQ0NOYWFla19WVVhuV01CbGNyYmxxb3p4ajhURjNOOFpzSzE3NDN4bWRjZENuX2otbVFXNW5LUmxQcWw5RFpFbzZuZ19DNktlRkEycVlCU2NrZjNJZUtQQkhWbzJBbldOcUREbmFRRUZ6S1BUSkw1TGJIWFZWd3BzZHJxMjl4U24teDZYTFFUc0VjM3VzY2F3eGRBenZrdkY5SnhsYlQ3?oc=5",
       "fonte": "Portal do Estado do Rio Grande do Sul",
       "data": "2026-12-03T22:10:36+00:00"
-    },
-    {
-      "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNYzVoMUFMdkRqRURBMGF6Z2dFMnM3MHltUXJhWGpXYVhFSDI2d2pTUDk2YWJoNkc5eGZmSW5CX0UycTRRU1BiSWtPQ0xmUm9rRGxidWZOdmhqTzk4WTdTbUhVU3VrVnNPMWNqX2FvVHk4ZkxBMVFNYzFRQklSS0pxdGE5bEdBYmNhdmt0VWtpRXlURjQ0dy1BNC0xZUtVNkcyUG9oVHNWcTN0WjNJNVp6aVh5TjZ4djB3NW5QeXhPLVp4VzNLRG4xNG5wc3cxZi1xTUxYa1lkaVZZb1ZFeGZTZXNkWVYzZl9YMUpxWkh6MWplUTFQdnEzcGZudll5THY0cEQtaXNKSDd3RkpVT0N2dlo2cXUzTVJYTlpNbThxRXhITlVkOGM3aXlEcGRkQjg3ZlhRRU9R?oc=5",
-      "fonte": "Gov.br",
-      "data": "2026-12-03T21:39:13+00:00"
-    },
-    {
-      "titulo": "Senado Verifica: imposto do pecado não significa aumento geral de preços",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdzl5c1JRT1FnQm0wUTQ2VmJZVnFMTEQ2RmtJRGlEMFhUTGU3UE9YZkVQZHBOajIwYXlzaG14QlVZcHFpaDg4bWczblNEclRFZ2xlVFhFOGRRRVg5TUxSdUV1dWdXWnBmUk1hVGJ0dlJmQTlyWHZ1U1pla0RaZXBfdWppTTkwYTJpdzhEcEhyNllTbF9IeXdHTlNtZ2R2Z0ZFZVAzVUNlUHVyMGNPLTZmOUw3UmowckhnQWhtLUNPTVNjdDJKUVUxMHNYU1Ixdw?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-03T11:27:00+00:00"
-    },
-    {
-      "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlV5TzNqS2JXbzZvS0tHVHloMVhkMW00S1ZXQlo4a2NKa1dkeGl3UUlvVDB1SGRrY0c5RVhXaGhtMkhnYTFPZkFzelF5SFNxemRRWERJWlFYdmwzbE5adkNFQU11anE4b1dBWV9ldlJqZ3h4bmEzWm03X3JPRldSTEV5bmlkQ1lpeWxNZGxRWVJXS3RnMHk4WTlwY1d4X1doS1hXN0w4QVktQzAxbzUwNWtxRmtmQVNsS1hpblZ2OE1tTkJNaDFjUmhURENZY1VJbFhEOU16Vm5taVVjVXB2OG12NXpRUV9EbFlVbmhJM0x2RmkwU1h5WDJLMUFkODMwNVVha2hLM3ZjYW5KblYwWTZXMEFYZWxsX1EzclhIRk9nalBRT2I1WXFB?oc=5",
-      "fonte": "Receita Federal",
-      "data": "2026-12-02T20:32:29+00:00"
-    },
-    {
-      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOEx0TExsdmdRT1JXUWFEWlp5Sy1uTDRwcTJVV0FLRWl5R0tzSU45MzdWbEY0dUc0d2hxNG9vN3lDWnFfOEowN1g1LUhJeHhUZ2JtX3pRN0p2X1Y4blVrbzhtbkVGVmdDdnRGdjlQSnYtUHhESlh0RXhvelY5VjJSN2xkRHNPZHFhOWkxYWlyaFdRU1ZMNmJsOUkxN0VIU2hfWC03alpKaVF3YmlkYmFES0FtMTE4eC1pRjNCbWhlcDRyZw?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T19:49:06+00:00"
-    },
-    {
-      "titulo": "Comissão mista da MP do Imposto Seletivo é instalada",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDlyR1ZTWVNCQzNaejNaWTViWkxhdWRPTnlORDEyNnFsMUhSaVloMkdkWk9iSGpZc2thTHd1cjFYYU1TbE12UzItNHdFcXAzRGJwbHB5VTd4UlJTUkw1TzZEeUdpYWhFcUx4TVZFWWJhdkdLVTZCRlhKQm9rOVpNNGppa1k2bXVCNFlfdXU3VFNSOGp4V1RscjJTdk5hT2pTcE54VzJzWHNXY1hOUjh6QXhtd25KMTByWFBTRHkyTDJ6VGRUaUVJUmlfNE1DQ0VLYmp4UXZZUi1RYzlha3c?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T18:17:58+00:00"
     }
   ],
   "previdenciario": [
+    {
+      "titulo": "Fala.BR passa a receber envio de reclamações pelo WhatsApp",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHBDTXRSTG5EaVd5V295YTRhbGgwUHdUSEoxUDU4a1R4aDBLUlAyWUpzT1dJNW5QMkR0Um5rVzZtUTdXRU9MYkJZVDJXcG5jMG9sclFyNVJRQkNsMGdPYXBLdjU2MGxrcmpNZklpODhPYUViLXhUQ0w3MDVYLWk0Q0c1T2IwZTc4STVUN2ZUUmFRcTc2ZXZMaWdxX2YtWVpwakJFMnNnZmRKOW1ud2kzRjZQSlREaFptQkE?oc=5",
+      "fonte": "Ministério da Previdência Social",
+      "data": "2026-12-04T17:23:00+00:00"
+    },
+    {
+      "titulo": "Acordo liderado pela AGU para devolução de descontos do INSS vence Prêmio Innovare",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSktNM3ZwZG1LT1ktQ2VXUWVJYkVFRWtVOW9Bd3U5V2pwVDhGcEwzaUZzLUtKMDlPZWdobmhNYzhqQ2RJQV93czlmMk5ic2pVSWdGQ3laRjk0RjZDQVJITjc2LVRkcFZGemh5UnpvemlJOEpUOWphbzVZRlh6SWtxanhucEdrZjdVaUFyNU5xSmRaWW9PaEpiYk0xSk5DRENGeDgtUzVZNE1jdzRQYTVvOVR5Z3JkdVZnMGJ4bElwc0RqZkJ3T1Rvcl8wRQ?oc=5",
+      "fonte": "Advocacia-Geral da União",
+      "data": "2026-12-03T20:18:00+00:00"
+    },
     {
       "titulo": "BPC garante proteção social e renda a pessoas com deficiência",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemp1THBCbjlTWVVmWV9hS1prQkVuLVFEQjliUndYQ2RBb3VudlpET1EwakZ6c2p6UURuRlNuNG53Ti1DYTNwZE5mLTBaY2hEak56dlZKX0dSVDl0eHQ2U1ZvSGhKS3JubDY4RGx6UzlhaS1wUTh4TzRsQnVoMHBXRzJualY5T0RkaGhUYW9RMGQwSEt0T1Bqc1I3X0prM2hQX3JHYTV0NjBrVHpOanc?oc=5",
@@ -52,28 +64,10 @@
       "data": "2026-12-02T17:55:00+00:00"
     },
     {
-      "titulo": "CSP analisa restrição a benefícios penais para reincidentes",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSFVGdVlLNk1ocFVha1RHRm9OS0tubHcyVXp6cDBMQVQ5VzFMWGViYU5mT1dCMEg4c0xUc1hwNHNwdVBEbHFtUlB4S0Ryb1hPam5ESEg0X1lhWS1LMTV3endZVkNHQkdLSFFtaEZoUDJUY2c2TmdicDFZeGVUbmxQeUxJZU5pbVRkN0RGVGhOelBUQkxtSkVhdUplbUppV3gySmRDLW9wVzBTQkdVMUVIZVlxTDdzSW1XVWl6b1pUUUJ1TUMtSy1DSlBJek9jMVhVY0k2RDNrMkFtTERBdlJ0THZyaw?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T17:19:27+00:00"
-    },
-    {
-      "titulo": "Força-tarefa Previdenciária detecta instalação clandestina de equipamentos em agência do INSS no Ceará",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNU2ozd2NwRmVpYzZFZmR0b2lKWU5VbzhuYnZlUDlydTNrR29qVWQyaUVoQjM4TGtSZUJKXzdST2lKc1JtZzlnMVdnNzhyTWtOX0dJOWdvME5lUGN1ZnY3MldCRFBBZ2NDOHNTN25yS1dPVTlXTXZ2cGRpMU9XV3VIenU0bEVhYkx3eGVKdTlHTDBBMURjSGd0T3JIenFOcDJPZVlKem53SFBhRjd3U3pPM3NMekFSajgwZEZMcEctdFd1Wm5qMVBDZzdIYXFOVjVFTVpDMUtOaFl3Y0Y5MHlNZ01OaHBWWVQtM3FZaWl1c21Sa0cw?oc=5",
+      "titulo": "Saiba mais sobre a Previdência para MEI",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYjZGSTctZmpKTTZmVE9ycHVkeFJCVDVSUThreFZoTktteF9wRG1WcFo1ZjkwWGNIVWxSZEIwd2MyVVIyeTFrWm1vdmtoU2xfLWtvbFdiRjFybGNaTzlKX29aVzE1cW1TcVJLZlJwZXZLaGNkWFg5MTExeTd4bmZkTERBaw?oc=5",
       "fonte": "Gov.br",
-      "data": "2026-12-01T20:27:22+00:00"
-    },
-    {
-      "titulo": "Segunda Seção limita responsabilidade de empregador por recomposição de reserva em previdência complementar",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQQ19HZl90cWVSRnh6bDB6Vks1aXhUUlNnd29vNS15amt5c0RoQlN0QURGVTVUYlhkX2dYaFRHbUtRZnZ2dXpVUEdTTUduUm9Geng1ZV91RG15aU91Y0FsSjFKN3NaNlpOSEhUeUJfQklKR2JxclVSTHk0ZzRKekd3QUkyaXdkaENNQ2pKaFhoUFJ5SVBmVy1TZGJqZU1ndFY3WXhrbXNaRFhEMnZmMVpMVlAyNEJWM0RJQU1FWnBGNzF2c3BQWXR1QTF2MGFFTk5UZmhEMjljTC16OXR6WHJpZHhwb0RmSUV4eUdjd015TlZlY0lPaURFTVBXMlpzcER5SVpFQjdXV1RKLUtJZTdtYXByMUExam13bXBDeg?oc=5",
-      "fonte": "Superior Tribunal de Justiça",
-      "data": "2026-12-01T10:10:00+00:00"
-    },
-    {
-      "titulo": "Mutirão de atendimentos do INSS oferece mais de 18 mil vagas neste fim de semana (28 e 29 de novembro)",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEk2U1JhaEVzMUlCc0VncGV2bFBXQXpPQkwxY2pxeWNCT21CWWNiWlFUVjBCQ1cxM1F4RFB1STZkaFpQMHBfWjQzbTluN3hac0NvZmU3TWhqMXNRYzBsenN6Z0RyMlJHcXdJaElGb1oydWNjWTNGa1RxWlZaX0l0T3NSbjJlUW5UNzlxVExxbUNleWl3LURaaEU1TnJ3M3IxaGlJTWloR3NQUERQTWQzcTMyNkYwdGJGZzh0UzJVSHQwdjRvS01mRkM1ZEhwVFNwbFZrdWhB?oc=5",
-      "fonte": "Gov.br",
-      "data": "2026-11-27T12:47:16+00:00"
+      "data": "2026-11-27T21:06:27+00:00"
     }
   ]
 }
