@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 from urllib.parse import quote
 
+# Os artigos ficam no blog (ClickHunt, na Vercel), não mais em /artigos do site.
+BLOG = "https://blog.waschburger.adv.br/"
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://waschburger.adv.br/"
 WHATS = "5549991728535"
@@ -139,7 +141,7 @@ def menu(prefixo, atual=None):
 </div>
 </div>
 <a href="{prefixo}#sobre" class="menu-link">Sobre</a>
-<a href="{prefixo}artigos/" class="menu-link">Artigos</a>
+<a href="{BLOG}" class="menu-link">Blog</a>
 <a href="{prefixo}#contato" class="menu-link">Contato</a>
 <a href="https://wa.me/{WHATS}?text={quote('Olá! Vim pelo site e gostaria de mais informações.', safe='')}" class="botao botao-branco botao-menor">Falar no WhatsApp</a>
 </nav>"""

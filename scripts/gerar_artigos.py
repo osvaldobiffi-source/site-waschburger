@@ -1,4 +1,8 @@
-"""Gera os artigos do blog (artigos/<slug>/) e a lista (artigos/).
+"""DESATIVADO em 2026-12-06: os artigos passaram para https://blog.waschburger.adv.br/ (ClickHunt).
+main() só gera páginas que levam ao blog nos endereços antigos de /artigos.
+O resto (cabeca, rodape) continua em uso por gerar_servicos.py.
+
+Antes: gerava os artigos do blog (artigos/<slug>/) e a lista (artigos/).
 
 Cada artigo só vai ao ar depois da aprovação do José: enquanto não aprovado, fica com
 "rascunho": True (não gera página nem entra no sitemap). Rode:  python scripts/gerar_site.py
@@ -7,7 +11,7 @@ Texto informativo, conforme o Provimento 205/2021 da OAB.
 import json
 from pathlib import Path
 
-from gerar_paginas import AGENDA, SITE, e, link_whats, menu
+from gerar_paginas import AGENDA, BLOG, SITE, e, link_whats, menu
 
 RAIZ = Path(__file__).resolve().parent.parent
 AUTOR = "José Viro Waschburger"
@@ -313,24 +317,39 @@ def lista():
 """ + rodape(p, whats)
 
 
+# Endereços antigos de /artigos: viraram páginas que levam ao blog (os artigos agora ficam lá).
+ENDERECOS_ANTIGOS = ["", "aposentadoria-rural-quem-tem-direito/"]
+
+
+def redireciona():
+    return f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={BLOG}">
+<link rel="canonical" href="{BLOG}">
+<title>Blog | Waschburger Advocacia</title>
+</head>
+<body>
+<p>Os artigos agora ficam no blog: <a href="{BLOG}">{BLOG}</a></p>
+</body>
+</html>
+"""
+
+
 def main():
+    """Não gera mais artigos no site: /artigos e os endereços antigos só levam ao blog."""
+    import shutil
     pasta = RAIZ / "artigos"
-    pasta.mkdir(exist_ok=True)
-    (pasta / "index.html").write_text(lista(), encoding="utf-8", newline="\n")
-    for a in publicados():
-        d = pasta / a["slug"]
-        d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(artigo(a), encoding="utf-8", newline="\n")
-        print("ok", a["slug"])
-    # sitemap: acrescenta artigos (a lista só entra quando houver artigo publicado)
-    if not publicados():
-        return
-    sm = RAIZ / "sitemap.xml"
-    s = sm.read_text(encoding="utf-8")
-    for u in [f"{SITE}artigos/"] + [f"{SITE}artigos/{a['slug']}/" for a in publicados()]:
-        if u not in s:
-            s = s.replace("</urlset>", f"  <url><loc>{u}</loc></url>\n</urlset>")
-    sm.write_text(s, encoding="utf-8", newline="\n")
+    for d in pasta.iterdir() if pasta.exists() else []:
+        if d.is_dir():
+            shutil.rmtree(d)
+    for rel in ENDERECOS_ANTIGOS:
+        d = pasta / rel
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(redireciona(), encoding="utf-8", newline="\n")
+    print("ok /artigos leva ao blog")
 
 
 if __name__ == "__main__":
