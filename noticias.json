@@ -1,11 +1,29 @@
 {
-  "atualizado": "2026-12-12T01:59+00:00",
+  "atualizado": "2026-12-13T00:45+00:00",
   "tributario": [
+    {
+      "titulo": "Publicação do programa EFD ICMS IPI versão 6.2.1",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1Ba1ZQbWF2ZUMyTEduLTNqckp0NkFBQUtuXzZ1M0JyWVVrQlRqUG0zb2YwdV9Ha1p4RnVWenVsU2hkNkhwb193MW5mUlBQbE9vai1ZLXFjN2xXa1FWQWI3UndTWXFEY1BJM2JIUmJUc19EaG41MkJjXzVTUzFraURyQ3dQSTJHQ0UzQjkxem5qS1hZc2F5OHhiRHlQMmZNODN3d0xVSm14dl9jdUV6bUFB?oc=5",
+      "fonte": "Gov.br",
+      "data": "2026-12-12T15:44:23+00:00"
+    },
+    {
+      "titulo": "Congresso Nacional promulga Emenda Constitucional 143 e fortalece a governança fiscal e o equilíbrio das contas públicas",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeHRRNnVYSjdXOUhFN2dlMllaSml3X181cmNJd2tULTcwNTRuWDAxcnFXLXItRkpZSTd5YXBsTDBScmFYT0t2RHBtMzlGSTVrbHhtWm5ZVEZYTUxGQWtlMVhJYVdjQllnOW5QV202eGhUdkFNNFg1ZFJ2U1o1SUNzMmZQUnd3cHlqRE9MUHlNU0R2YXhvOHpTS3U1cU9qNGhDbkFoTjFTdlBNOFYzdW4wNlpXVzJBaTBidlNwRDFnUXpYMDdvRzc4SnZ1YUJvNUh4RTB4VWtvcktveUlWQXRzWmc2YTZIVHNUZEZISGVOcw?oc=5",
+      "fonte": "Secretaria de Relações Institucionais",
+      "data": "2026-12-11T22:19:00+00:00"
+    },
     {
       "titulo": "Liberadas novas APIs para Apuração de CBS",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1U1ZE1KSTZWWHlJalVZODlFVDJWdDBuekMtaWhsVHNHbk9VdWRiU3dVM0VJZmlickJHeWZiTlQ4U3FWOERJaXh6N2hYeDZ1Vy1oVUFqaDNMVkdqUjVJNENHbWFqdlZiU2xoLTRrdlhvZFJoaGVPa2Z2b3ZLR0JEblYxX2wyeWlJdmJPcmFBejRmLUtFZFhiM0F4UTlhVVJyN1dVZzNWRTVZcnI2SUFabE9sbw?oc=5",
       "fonte": "Receita Federal",
       "data": "2026-12-11T19:27:04+00:00"
+    },
+    {
+      "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNFJGSlBiNHJuRjhoQ1NFWjlwREpEZ3IxQVhid3J1dkduN3pzT1doRm1US1pjR3FBYnJRbHZ3enQyRmk3Ulk3SDV0cExlTUVUVFFJMmk5ZzVHeGFFbS1MZU1nMEFrZXh2N2FidUlrNVZFOHIxRlJRWlNKMkJleEVSWVM2Z0xnQTdSVVpDblpYV0gzZkEtRXdhUlRkTFNXN3pDM1haZ2lqaFRxTTJ0eXktNWZMRXltMzR6VDlGY19JeGdieUs0SmN4aE1HNlhnMjc3b0xzaXZiWTZqZVVsWWhuU2NKcU10RlFMVEZ2T2tKYnlqbV83MWxJTms3aWUwU3FLRWhYaEpkV1BMLTgxWERWWk9qbkNic0xsd3FOeERwQzhEQQ?oc=5",
+      "fonte": "Receita Federal",
+      "data": "2026-12-11T19:21:00+00:00"
     },
     {
       "titulo": "Senado define alíquota da CBS",
@@ -18,27 +36,15 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS09PdEE5THFoN2ltMjZJOHAwQllMbEFpSjE0b2pIWjh4Z1p4RkkwRmNQWWZrMjhPdnlXNzM3RnJWVmk4TGJRdTRTdVMtVTVEQ0FJM3pUZ2lUaTRoeVNNRzZQUmI0bGcwcnFPYzFZVXJDWW1DdWt6MTFkdExjbGM1b05KRUI2MU9meG1VNE5DYUpoeVFQWmF2VmI1NUJlUDR2VUZsbnZCaDdmNDRCZ3lSTUFzZV9EbEEtQTRnNXc5c0dCUQ?oc=5",
       "fonte": "Polícia Civil do Paraná",
       "data": "2026-12-11T17:10:00+00:00"
-    },
-    {
-      "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlRCLTlIWU5tUGhYVU5oay1mN3U0LWtrZzE4SmhJN3RrZmRkQzJ3MmZCcEFERVM5M3lZdWJ2QWR4aE5IRENORnB4aU4wa2JRM0xDakZlbHhVTUdIdk9kLXU2QWdEU0xWZGpwR2xEc3k3Q3RtMXdFWDJzSmZaUWNRZklfbnNRLVVuczhvN0tBY0loZExqZm5oaVo2SkVLajVjTzBBSkppOUl2OEl4SHF4Vklhc215ZUtN?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-11T11:31:46+00:00"
-    },
-    {
-      "titulo": "Fazenda confirma permanência da Procuradora-Geral da Fazenda Nacional e do secretário da Receita Federal na gestão do futuro ministro Luiz Trabuco",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa243bVJYNzBEekU2OFpfR0k5UUhfckNhby1maWZPbUVrb19EV2pIbzRpcVhTZklHOThLWUJ0ZWQxQVhFTXdPWTlOSUVVUG1uOFhwR1paWXhOTUM5VFlMem1JazdHT1ctVGZ0ajd4NGtURTJPcWQ3R2ZxazVOUGtFQmxMeFBfR0JMeVp6RjBkZ3FYUTktQ1FMQ3hNTXNFQldoRU1RWlhiVXhVLWVaeXdBNDNoeTJYNUNWZDN3cHhfNEdWaDBIRzBJTU9oRk1QMHdPQnNtdy15WDJVOUZIcVRwWnlWWjJodVhYTFlHdEtoZWNpUkJHWTJwOGVFMUVkT2VySW9RQ2pobC0zMnQ4Nk52eVNodFRJOTd6bEczRGVpQm8tbnV4Q1JGTk1FZV9VWUZZWVEwekZ4TDVIM2psbUM2VDI3aGVSUWRVQXoybWJMcG1oRGRXWC11dy1B?oc=5",
-      "fonte": "Gov.br",
-      "data": "2026-12-10T20:58:36+00:00"
-    },
-    {
-      "titulo": "Plenário aprova prorrogação de benefícios fiscais de ICMS até 2028",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmhoTjlfZkViQzh6cDFxU3VTZ01VNWNDSGJDSmUxWUNhUk5ONGZGeVV5RTh0SWMxN2VlWFBnR0pfUndXZjVUcU5GQ2pwRTJjNnFDdG80N04zblNEQ2NIV2FnM2FTV2FmQWc4S3FHOTJLOG5vNFNxd3RyQy1NWkprUGRlNjgwTnpTSjJHRk1XTjBjRktVeWlaRw?oc=5",
-      "fonte": "Câmara Legislativa do Distrito Federal - CLDF",
-      "data": "2026-12-10T15:32:00+00:00"
     }
   ],
   "previdenciario": [
+    {
+      "titulo": "INSS inaugura primeira Sala Lilás da instituição no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUi1xbG94ekxKREhqREpKRzFNbXBLUy1qZDdsQ0ZSVVh0QVZZZDBnNzhndng1ZnZRTm9zRUQ0ZXVOZ1FVc0tYYmsyZkRLbnFmdTN5TzE3cVlFRTAyQmJVdjA4TElvd1dLY1paaFJud3FfOTA1MEFPUWZQSzRMTENLSVZ3aF9VeHZPOUdGcDRESkNEb21NYlhxUGlvajd1V3BCVkFhV3h3?oc=5",
+      "fonte": "INSS",
+      "data": "2026-12-11T19:05:00+00:00"
+    },
     {
       "titulo": "Mutirão de atendimentos do INSS oferece mais de 7 mil vagas neste fim de semana (12 e 13)",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTBjTmZOQktaXzhJWXZJOHk2bGVvSERsMVdmWEtuMmU0ZjE4RFJ3MnowOVFoZXZobTdPRUlCTXZMVHBuRlBCS3RMVHVLZG05dHo5YnNVSmRrREhZdHlxQzgwSG5FY1FZcmN4a2RRRnBmSWM4eVJCX0k2c3lSVmZiWGVrbmxMaXFEN0JLaDdaUUJiVXJyU2c3czNpZjRJYXFRZ1k3SHhNZDc3SnVTN0tFVUxKVnB0OXIx?oc=5",
@@ -68,12 +74,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVJQbHpDYWdDenpuZHYwNHQwZ2pEUlBWdlY5UGl4WTJfdTRvSGtvdTZVbkx3N0RwZlJRN09jZUlPNGVQZXJUUmxaQ2FOY0x3YnFDcVVlb2k5dDRibE4wbnV2dGpQaWl2eUs2bTVJVmRHX1RndTVZaUtNVS0yZ09DRS1lNmdUTFZGR2lWNDhvN3pTWDRVZ3BsMkJnRDVUV2RjSUxWRlVMZmlvMEt2WEc1TjI5cWxndw?oc=5",
       "fonte": "INSS",
       "data": "2026-12-09T16:57:37+00:00"
-    },
-    {
-      "titulo": "STF vai decidir se cálculo da aposentadoria de pessoas com deficiência mudou após Reforma da Previdência",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdUlncWZxMHU3WlFzcC1hZDRUT3VwWTFib29mVFRSWlJyRWVFWUxIRElFd2RLUjE1bWNIYWpBdzRpZE9KUnpkVFRxSEFHUlZpNmI0SlRIQU9sQlhSeU16Q0QxV2h2SWZ1WWhxWjR0V0JrVTliUWd1aUJqdWJvUHFkNnBHc1BGY0V4X19hOUI3MEVjZTQ5ajFUZEVlVnFjQndDYjBBYzNjc091YXd6dEVPV2pxOEduXzIyZVNUUlRfbFhCU0JEZFRlbGRmOVpId1RMMjF4Z2VUSFJkMnlnUlRqOQ?oc=5",
-      "fonte": "STF",
-      "data": "2026-12-09T11:38:00+00:00"
     }
   ]
 }
