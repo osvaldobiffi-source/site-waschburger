@@ -1,12 +1,6 @@
 {
-  "atualizado": "2026-12-13T00:45+00:00",
+  "atualizado": "2026-12-14T00:19+00:00",
   "tributario": [
-    {
-      "titulo": "Publicação do programa EFD ICMS IPI versão 6.2.1",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1Ba1ZQbWF2ZUMyTEduLTNqckp0NkFBQUtuXzZ1M0JyWVVrQlRqUG0zb2YwdV9Ha1p4RnVWenVsU2hkNkhwb193MW5mUlBQbE9vai1ZLXFjN2xXa1FWQWI3UndTWXFEY1BJM2JIUmJUc19EaG41MkJjXzVTUzFraURyQ3dQSTJHQ0UzQjkxem5qS1hZc2F5OHhiRHlQMmZNODN3d0xVSm14dl9jdUV6bUFB?oc=5",
-      "fonte": "Gov.br",
-      "data": "2026-12-12T15:44:23+00:00"
-    },
     {
       "titulo": "Congresso Nacional promulga Emenda Constitucional 143 e fortalece a governança fiscal e o equilíbrio das contas públicas",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeHRRNnVYSjdXOUhFN2dlMllaSml3X181cmNJd2tULTcwNTRuWDAxcnFXLXItRkpZSTd5YXBsTDBScmFYT0t2RHBtMzlGSTVrbHhtWm5ZVEZYTUxGQWtlMVhJYVdjQllnOW5QV202eGhUdkFNNFg1ZFJ2U1o1SUNzMmZQUnd3cHlqRE9MUHlNU0R2YXhvOHpTS3U1cU9qNGhDbkFoTjFTdlBNOFYzdW4wNlpXVzJBaTBidlNwRDFnUXpYMDdvRzc4SnZ1YUJvNUh4RTB4VWtvcktveUlWQXRzWmc2YTZIVHNUZEZISGVOcw?oc=5",
@@ -36,6 +30,12 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS09PdEE5THFoN2ltMjZJOHAwQllMbEFpSjE0b2pIWjh4Z1p4RkkwRmNQWWZrMjhPdnlXNzM3RnJWVmk4TGJRdTRTdVMtVTVEQ0FJM3pUZ2lUaTRoeVNNRzZQUmI0bGcwcnFPYzFZVXJDWW1DdWt6MTFkdExjbGM1b05KRUI2MU9meG1VNE5DYUpoeVFQWmF2VmI1NUJlUDR2VUZsbnZCaDdmNDRCZ3lSTUFzZV9EbEEtQTRnNXc5c0dCUQ?oc=5",
       "fonte": "Polícia Civil do Paraná",
       "data": "2026-12-11T17:10:00+00:00"
+    },
+    {
+      "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlRCLTlIWU5tUGhYVU5oay1mN3U0LWtrZzE4SmhJN3RrZmRkQzJ3MmZCcEFERVM5M3lZdWJ2QWR4aE5IRENORnB4aU4wa2JRM0xDakZlbHhVTUdIdk9kLXU2QWdEU0xWZGpwR2xEc3k3Q3RtMXdFWDJzSmZaUWNRZklfbnNRLVVuczhvN0tBY0loZExqZm5oaVo2SkVLajVjTzBBSkppOUl2OEl4SHF4Vklhc215ZUtN?oc=5",
+      "fonte": "Senado Federal",
+      "data": "2026-12-11T11:31:46+00:00"
     }
   ],
   "previdenciario": [
@@ -46,9 +46,15 @@
       "data": "2026-12-11T19:05:00+00:00"
     },
     {
+      "titulo": "Encontro nacional debate aprimoramento da Política de Reabilitação Profissional",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNkZ2eUdXLTJyMWxBQW85aVJEWGVlOHk1eEh2XzNKTmphSWNmY00ydEVxQzZjMkJTZXRMTWd1QnIydU1zeGNOUG5HWXMtSjJtTVpwbEZTZDl1cC02aUxaT185ZlNudnF4dzBWd1d3WkVibnhkalY2ZGpXSWZmZzBEaXhYUFhNdXNlZVZ5SHZzc3NiVk5RWEMyMldDMWYzSU5uM0ZPTTBqVTZTNi1SZ2FURWw1V1lseVQ3SGViWjBlZmhwZ0Y1Qm5yeWNhOFVwekxRU3VkYWJB?oc=5",
+      "fonte": "Ministério da Previdência Social",
+      "data": "2026-12-11T17:51:24+00:00"
+    },
+    {
       "titulo": "Mutirão de atendimentos do INSS oferece mais de 7 mil vagas neste fim de semana (12 e 13)",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTBjTmZOQktaXzhJWXZJOHk2bGVvSERsMVdmWEtuMmU0ZjE4RFJ3MnowOVFoZXZobTdPRUlCTXZMVHBuRlBCS3RMVHVLZG05dHo5YnNVSmRrREhZdHlxQzgwSG5FY1FZcmN4a2RRRnBmSWM4eVJCX0k2c3lSVmZiWGVrbmxMaXFEN0JLaDdaUUJiVXJyU2c3czNpZjRJYXFRZ1k3SHhNZDc3SnVTN0tFVUxKVnB0OXIx?oc=5",
-      "fonte": "Governo Federal",
+      "fonte": "Gov.br",
       "data": "2026-12-10T19:58:00+00:00"
     },
     {
@@ -58,22 +64,16 @@
       "data": "2026-12-09T21:02:16+00:00"
     },
     {
-      "titulo": "INSS orienta sobre prova de vida e alerta para golpes",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbEdpWlpJQlN5c0ZFM04yQjRBUVZ3Q3NxbktKc3lndEtLNFJsWWJqSF93emhBT3RJLW5RcVA2bXFMSUxTM19TSXhnSzBmWEstQTRQWl9sMEh6bHB6WUp2RS1yMTZVakVkOEJuUWtCd2w2YXA1Y3pyMUxEQTQwWkVxVXlVWU9VUnRRbHQ4?oc=5",
-      "fonte": "INSS",
-      "data": "2026-12-09T19:32:03+00:00"
-    },
-    {
-      "titulo": "Períodos de atuação em atividades de gestão e orientação podem contar para a aposentadoria de professores",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRExzMEZjREpiSW1hTzI0Y00zTnQwTU51VTh2R2dXZ0pNTEJsbnBmLXZITDBHVTh1dU93M3J3WFZjM0Q4TnIzNWpPVVR6V1ZBbzg5U2VrbTI0OHVkR0k0RExsYkNRUWFuOVR0TWh6ZENQZTJBNXp5VmNSTDEySDhESHRUWkcyUy1NbG9Ba1FXcDhoLUlfM0dJbnBPU1V6RzlGN2xKbkhVU1dsV3RGZE92N2o4ZXMybjdmd1JjZm5qaVFQSk8tRlNyVDZtTnlORGZ3ZkdpTkpRbjRvaTBXdm5teDNPcVhXdG9VempjWWI0Vjd1QQ?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-09T17:20:00+00:00"
-    },
-    {
       "titulo": "INSS inicia teste com inteligência artificial para facilitar uso do Meu INSS",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVJQbHpDYWdDenpuZHYwNHQwZ2pEUlBWdlY5UGl4WTJfdTRvSGtvdTZVbkx3N0RwZlJRN09jZUlPNGVQZXJUUmxaQ2FOY0x3YnFDcVVlb2k5dDRibE4wbnV2dGpQaWl2eUs2bTVJVmRHX1RndTVZaUtNVS0yZ09DRS1lNmdUTFZGR2lWNDhvN3pTWDRVZ3BsMkJnRDVUV2RjSUxWRlVMZmlvMEt2WEc1TjI5cWxndw?oc=5",
       "fonte": "INSS",
       "data": "2026-12-09T16:57:37+00:00"
+    },
+    {
+      "titulo": "BPC completa 30 anos como instrumento de proteção social e garantia de direitos no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWZ5S0tLUDBrMVF0bnN2S0NuZ2pxR1Fja0dkeUowcWFlU2ZVOUJaQ2t2Q3hPNDhWeGE4YS1IUC1Ld3RMLXZ2UGxoZi0ySV8yREdsMUtzYVFPaVRxT3N5OXk1allYSnlzQ004bl9mRUtKQTNNY0x0MG1qa25mRkY1VGN0MFllTXk3QnJOQm00LTU3NHdpRDhMVFRsa09nMzZYX19YQVpYcG8yR21DSUdyZUVWWkp1cnpkTW1JdnM3X2wtM2lweFptMzZiUDFhaTRJYzNKblZJWTViMWJna09RN18wOF9jRjlP?oc=5",
+      "fonte": "Rede do Esporte",
+      "data": "2026-12-08T23:08:00+00:00"
     }
   ]
 }
