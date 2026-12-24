@@ -1,44 +1,56 @@
 {
-  "atualizado": "2026-12-23T16:06+00:00",
+  "atualizado": "2026-12-24T16:00+00:00",
   "tributario": [
+    {
+      "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXdOOTZ5Ykd1dnRBZDNEYTlHQjJpclAzOXg2MmtnbEpPVnJiMGY4b0V4RmNnYVpnXzRwNjZ2YWJwTTNld085U01xdjJ4Um1nRDV4NWh3Y0RORk5TRlNrVENMV1VfRkpBM05vMGZUQkIzZmNOdEFwM3d4QlRDQUVRZFpLa1p0cjhEN28yM0JGQ2NqQWdMQ3d3T0E2UThweV83WmtRMjZlelZ2WVdVR3laUy1VUm1ITFktSzdBYg?oc=5",
+      "fonte": "STF",
+      "data": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX0hqY1F2dkpnV2ktT2NrQTcwQm9qd0Jka19ib0ljVlNhYk5qd1JEaUJBa0ctQklITTJfbGRxZUJJNXBUWmlzN3pFM0M1Q2dUMlNuUjBuelRyQk1MbXpFY0ZuVjd3NHNOUmUzTW9qMVhYcVgyNFBleHJfWDdQNnlsekdMRmlud0hXSnpEZV9xamRxcW9VX1J5bGw4VUZuZU50VVVQbXhCWVNCUmFPUlhkMWkyWHNTQU8wNkdLbGQtVWVWRWN4R3NSUEMtaGdLRVM3RzZjT2VqWEE5WUdpZXhVamY3VzQ1RWhfVG9GWlBsUVotXy1oVHhrYXhvb1owUW5lR1NpekRR?oc=5",
+      "fonte": "Governo Federal",
+      "data": "2026-12-23T22:33:00+00:00"
+    },
+    {
+      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkxCTlI2R2RwOG02N0dLRFlqcHkyTVRIVWNLaHQ2X2o5Ynd4Y2xTOG15MWhMR1paQ3YtWmFZN0Q0MlVFNlMzdEtQM01QOXJIckwybGJkMVlPY0F5RTVfTmV4ZktuYnNOaE5BZEpMaERvN1BLaG9mcWNqLW15V2pTYm1rUU9fRkYwSFFnM1hHMWJQNFJPMG5KdGdNUnl6Q2lqdzBHckJjZkZnRGFfNkRlSkJRcW50bWpfOTBPR0ZGbDJrdw?oc=5",
+      "fonte": "Comitê Gestor do IBS",
+      "data": "2026-12-23T21:10:00+00:00"
+    },
+    {
+      "titulo": "Implantação do Emissor Nacional Web para os Novos Fatos Geradores da Reforma Tributária do Consumo",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1NuM0xOUGFMRkFwNkkwTzJUUVFhLVg2aWxhNG1WejV1aVBfdFF4Y2hpTUFPdXllaU9UN0w4SE5XeVRDdUloMVY4QUlZc1drdl95UjN6d2pJM3hPUWRTZEFMOGlfYy1GbV9jS3VRODlrQUVnWWpTRk9vTjJpQmV2VWpOTDY1Q1JhYmo1YXhDZ0NQMzFfVXBLWTZ5UVYyQ0ZqTWFaZGFhT3NWSVc4RGxmOHpjYml2M3ZQTGpHME1XY1loWVZjcF9hOUk1NDdodW1YM3Nj?oc=5",
+      "fonte": "Gov.br",
+      "data": "2026-12-23T17:56:00+00:00"
+    },
+    {
+      "titulo": "Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQekxrMVExWkp6a2piMWZRZExPbEZ3UnBMdTd3b3NCOWU5Q3dWX2VoaWo5TEs0TmZTTTRpdzNlWUtkM3o1YkwxTnNYWVZaLVZkTnp1ZUlOUmw0cXdyb3diUFpxSDYzNVJfS1owelpMSDBoaUlabEVhTlk3NjFHSUpJZ3FyU1Bmc0dQZm91b2VQcWZqYllzdHphWHhVMnhZcTlmMGhpME5TY3dzSG1taVlPTGhJYnNJa25ZbTdxbEQ4Um5HNXFvbDhVNXlSTlIzMktjVk03ZlJ0bUN3ajVTbnB3ei1mMEZhZGZTOWxUVmNhQlJONEpDODJ4SmNFSktDZ1oyMWUxTTdLU0xXUUh1X1hMMk5SX2dpX25BU0F4blYtX2xucGF4UnlfcTd3?oc=5",
+      "fonte": "Governo Federal",
+      "data": "2026-12-23T14:01:51+00:00"
+    },
     {
       "titulo": "Governo do Estado obtém decisão favorável sobre teto de gastos e mantém regularidade no Regime de Recuperação Fiscal",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFV1VTJLeElFOTFZVVBWNk1UM0VDTUIwLVhZcFJZNUMyZkZzQ3otamxqMmdUUDFwYXhxRnZDZ3lPZjR2M19Qa2NiNGdqS204N1lpTGt2VFlLTjdIc1ZRay15eUxPUmtheWszRGw5d0pXNEpsMDN3eU1idEpUT3Nqb3poYTBQNENqTzBfaldOdGI0UGdkaTVBX0lyVlhNSUtkNUJmQTdUU1JYc2Z5UUxHNll3R1pzeWxYcmlTTEVTcHFCRG9oV3FjelBnQkYzRDNCNXZJU3dETVU?oc=5",
       "fonte": "Portal do Estado do Rio Grande do Sul",
       "data": "2026-12-23T10:30:00+00:00"
-    },
-    {
-      "titulo": "Receita Federal transforma mercadorias apreendidas em oportunidades e fortalece a formação contábil na Universidade Federal do Rio Grande do Norte",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOX0c3OGE5aTJhZk85VGdGZFBFeEZaUkdTNnNRNnlSVjFSSWR4TkRJMVJKcURIdV9jZW5NRHFZYW43OGJ6dVBuOW13dmM3NW5SVmlEVGhxNG02NmFNSzRPNWxBY2I3azhiYi1wWW1aZEhpaDNFU3RZQzVlMmZIaDRiVV9kaF93NDVxWm1FemJkbXdCVTBhX3AtVzhHRDVhTkI2Y2RyUUh2WUZQV1NDa29QSnpCQTZ2bzU4clB1elRSajViZDUwOHkyeVA5RllnSlhqbzNVcUIwWkZ4cktuUlZhdTV3TGY3V2IweGxnZGI3cDUwTmU5aFNqdEhQdWFucklJd3pyT3VnN2lieVltYXFFaW1nLWtlOVJDbldRaVFMSGJLNkF0amNsa19HbzNxLUgzLW5lTnltRkJqNDF4VUM0?oc=5",
-      "fonte": "Governo Federal",
-      "data": "2026-12-22T20:04:00+00:00"
-    },
-    {
-      "titulo": "Nova lei altera tributação de passagens aéreas e de projetos culturais",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1NOZXBYcmwtSUlfbi1fUXJIREJMd0c3YTFtVzIyeDhTaGNpdVBPeV9IN3NGdVRHZUZUWmx0T3huOHgzVjl3V2RrS29GOXRFc3pwc1VGZnEtQ084Y21jWDVsNmFVTG1QVGp4UVJjS3NHcWQ2YXJrT1AzejRpenItRkd1aWt2UzdDRVlvdlVrYVJuR0RHZFd3d19vaWk1UFBrN3BaNnYzRnlXRG9FNVlXZmJNMGJNdnQzUkIxSW5R?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-22T14:18:49+00:00"
-    },
-    {
-      "titulo": "Nova lei altera tributação de passagens aéreas e projetos culturais",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeU11emFlWS1Gc3VGelJoTlNyaGs3SGllVHlaeU04b3Nmc1ROYi1SbkdScE83aUJhVEk0VUY3RkF2VVFlLWh4cnBHZmFreENNeWRwOVVGZlhBVk9BT181UUVKYVJKMm9ncXNRc1JmMXdJNnEyamhSVllhRXNRdGxRMmgzM0VUcXFGRVRyMk9waFoyOTh1TWJOQVJHYzRqdmtIYXo5dlhwUTB3T2ZhMnd4cjdVVHRUNW1reDJkelVIQQ?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-22T13:18:00+00:00"
-    },
-    {
-      "titulo": "Ministro Toffoli homologa acordo e adia início da reforma tributária",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ3dBb25mZjhkdGc1ck9XVXZZazJUZ09RdGQ5WVBubjBHWnMzaHh1aXR5YTBZQ2thaVZ2TXoxbkc1a2lmcWxxdWJsdkpTeTZsUHRvWklTQjJjZXJaSkJUUmJ2Tk5SWXlidjhGWkVMOE9RdnlGWUZGZ1ItWlJOR3Q2Q1ZySWhZbFMxZEF1ZHg5dWk0OTlCc2x5SHBfdmtMdERFWTc1RWZXbGtFWUV4OHFfMzZVblpPdUp4aXp5UQ?oc=5",
-      "fonte": "Advocacia-Geral da União",
-      "data": "2026-12-21T18:33:03+00:00"
-    },
-    {
-      "titulo": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
-      "fonte": "STF",
-      "data": "2026-12-21T17:57:00+00:00"
     }
   ],
   "previdenciario": [
+    {
+      "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHBnZTZ0ZlNJTlZMN3RjamQ2Q3FEejlKU1pFOHZCaGhZcVY1U3p6TVRtZWV6ZEtNbkVka05Ga1k4VWNFNFQyZEFna2FBNDdLcHh6QUFBeUVmRWZwWlNZeDVQdE1IbUVPSVNYbHhHcGdyNzJneUZwcU9zQ0UtZXltdGJQTUZyRk5pVlhPOWw4NF9yUkhpZ1kxTTFoUnlSUmJ3LUpNYnpjU1dlR1pk?oc=5",
+      "fonte": "INSS",
+      "data": "2026-12-23T20:16:00+00:00"
+    },
+    {
+      "titulo": "Duas pessoas são presas ao tentar sacar benefício fraudulento no Rio de Janeiro",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDFJVnBEd3FkSENYVExpaW9DX3pVcWRwSTk3cDVCakdCQWVXTk9RWkpyS2I5bjNNRmlVVGFvdjVrU084Tmo4TEJYd3Fkd3dzN1JFSjVFeTBzeTNrMDhmeTh4cGZIdDR5MjZnbWhwNEloSGxvak0ta09rT0FFYVVSZGNEMGVkal9KSloweEJiNXhoZGxIVHZjZlZ4VlBmQWVlNlRlT1U0UEwtcEZxbW5WRzdvU0lBc1VWejJ5YnpRQUFPSndocVk5WWhMMElTeVdUMkczc2hn?oc=5",
+      "fonte": "Ministério da Previdência Social",
+      "data": "2026-12-23T20:10:49+00:00"
+    },
     {
       "titulo": "Áudio: Criação do Dia Nacional da Previdência Complementar vai à sanção",
       "link": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-previdencia-complementar-vai-a-sancao",
@@ -58,22 +70,10 @@
       "data": "2026-12-22T22:21:00+00:00"
     },
     {
-      "titulo": "Períodos de atuação em atividades de gestão e orientação podem contar para a aposentadoria de professores",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUjBWemRVWjhtT0ZKTG9fN3BNNlBxTFpBWjN3SjdPbnlEbXZWVmFhOWNWbXRFSWM3NXBZWDI2aWJZX1NXNHh3RW43UFhvQWdYM0NVLTlpb0JiNlQtSGc4NWZVeHcyQmFzeU1TVW5TYVFwNV9rMWVVOGRWd2lVdWZzRl9fdlpnZDA2WGNSQU9FSGxEX0I3YlBhUWRRUjJ6UnR1Ym0wTkZiaTZLUlV6NVpTX1JzQ01vMDA4Sjg3NWIzVldTcmxuQ01yWkt3NDMzeFc2SlFvVkRYdzdWTUlCZV81Tm5CMFdOSTJEZm43OXlBN1RXUQ?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-21T21:00:00+00:00"
-    },
-    {
-      "titulo": "Nota de esclarecimento – É falsa a informação de que o INSS voltou a ter fila",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRWFyMXdKNHNKbXRCaUg1cWZVcXJyRkpvd002UTVLakV5R1JZQlE0dHhoR2ozRUVQQktpMjl0ZkoteTk3SzU2S3ZTLVBYZ2VibkVCS1VpSkhQeFVMeGlRQndsWjZueVNpcmdSN3ktV01NaGtCZEs4MEFlRjBQd3BGeHVRS3JFU2czNzhwbnFTWWwwVGM1X0JVWHZtbGx1UFZCclc5dG0yZGVuRlY3d1ZhR0E2OHcxc0JjWElYQ0VDUlVyVGkyYWFR?oc=5",
-      "fonte": "Governo Federal",
-      "data": "2026-12-21T18:58:38+00:00"
-    },
-    {
-      "titulo": "INSS tem novos benefícios para garantir mais proteção social",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVkwcDBSY1QxTzVpNWVCX1cyeDVoXzNMRmVCLVhFaE5UVUQ2dWFYaENZM2ZVLUFoYTNvaUVqSHVCdFRIbXlmbEFwMTVaTmVva2RqU0owbEoyck5rQjUzUGh2ZFRlWTM3R0NxVzdObGtNLVpwa0ZoMllCdnQwZC0taVBKejkwUEJzdHZYem12U29PQVRpQ3pPT2ZUc1BqUS10?oc=5",
-      "fonte": "INSS",
-      "data": "2026-12-21T13:32:39+00:00"
+      "titulo": "Aí eu vi vantagem",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXR0ItbEdWM2FJSE5teEpwbk1wTld4dTRkbGoxUElqN0JXZ3FQaWJNcWJjOUdFeldrem11UnZGdi1iUVJhVGEyQ1RyYVljMjdjR2FDYm1rTHNsRjlWZ2tNVk95OExmd0NVZzlBV1hvRm9NU1AyV1JZeWZrci1fUQ?oc=5",
+      "fonte": "Ministério da Previdência Social",
+      "data": "2026-12-22T14:42:50+00:00"
     }
   ]
 }
