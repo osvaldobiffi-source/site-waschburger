@@ -1,6 +1,12 @@
 {
-  "atualizado": "2026-12-27T15:47+00:00",
+  "atualizado": "2026-12-28T19:36+00:00",
   "tributario": [
+    {
+      "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subvenção de energia para pessoas de baixa renda",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3doRWN0MjBGTENsVGU1U3JXZnVTZ2RSdHgzYU1JZ1RseDh3Q3M5SHZzRFFVdEtRZElVdU9DSTF4ZzJ2RHoxRkh6NTBTNGlhYjV2UTk2UENoeDB2aG9pSm5rQ21Rc1FTZWdFSXZySEwteC15eEZMa25qU3VKM2pLN3lOWlM0ZGUtM2xYNFJyQXhtdF9WM1FNSHVacXR1c01UY0hORzY4ZTI0Z1ZNMGxiRHVvaHdtRWE2bml2VTZTMEhGN3Y4MWYyODNySTkwakd6eHZmeGM0MDVOSDE0?oc=5",
+      "fonte": "STF",
+      "data": "2026-12-28T19:01:00+00:00"
+    },
     {
       "titulo": "Vencedores do sorteio de setembro do Nota Fiscal Gaúcha têm até 28 de dezembro para resgatar R$ 24 mil em prêmios",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORi1nTk1paW1KU3NodHdLNGVKRlRUNGlxLTAzYTYxMi1KVXVDUWVBeTczdWVKdmNhbXNtZFJYLXdwUHJGcl82VTloekNGSWQ1SmpJUV80N1Q4M2Flc2VpNHhtRWdKbThTaXlaY0NuUHExNktvaUFETlpxekltaGtra3NPMUszdlRRVl93MFN4MUhUcXg1MG9kZzExNmh5eEhSWnB2T2VCZF9HdFlTQ2tZdkNuVm42dWd6VFdUWDVkZTRiTEJGX1p1NDYxLWEzZFlwNm1F?oc=5",
@@ -30,15 +36,15 @@
       "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPNzZIdHJIM1Nkaml5eU1panIzS3AwNDBlUklNNnlWY3RTTzVFc2wxZXFTaE5ndFhlX1lnTFNwYkhVYXhzTGtzcFpldzZkRFlBOGFRb3hYNGpTdnEzQjdkRzVKa2ZrLVVMR1o5cVNCTVBZVmZZZEdtWWswUUtONlZTS3hRYk9JWkg0TmdpWk1IZXpBM2c3TTNhdTl6Q1AxNEg2TDJ5NGt0a254VmxQV1B4OUlPckw2U2s4cVhWT1RRZm45ajhKWU1IdGp1LXh0cDBoODA0aEE4cXFXMnBVb1A4TVUtQml5LVlGZXBRWmFRUnl3blRlSjNONTZ2S01vbzdqTnNweWc5XzBwd2tRTnBMQ3lEbEpJakNYLS12d1U0ZmprY0F3UlZ3VUVsYU9MaEs1VThrWXRWLTVIUQ?oc=5",
       "fonte": "Governo Federal",
       "data": "2026-12-23T21:33:00+00:00"
-    },
-    {
-      "titulo": "FNDE, Receita Federal, TCU e Atricon orientam regularização das contas do Fundeb",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPazljZTJwR2JfcmNlUUNyX3owLTZkQ1Utd1RpeTI4dWxaV05aZ2xtRjVkbmlicnphaUlqeTdqSjJnSFZCRnR2UWJMZURUQmdrbW8tdEdQanFheVhZRVpaVGItSnpvbTh3OHkxU2pmdXd3UWJxTXVXc1lxbzc4MXl3a3FpblZZclpKbWF6UDd5S2VodWZMaTZ3OVgzeUV4dndKTmh5UE02ZTdTUm5TRzliUGVURWR0YlV3SjFPRUJPQldUX2Zf?oc=5",
-      "fonte": "Governo Federal",
-      "data": "2026-12-23T19:15:00+00:00"
     }
   ],
   "previdenciario": [
+    {
+      "titulo": "INSS nomeia 106 novos servidores aprovados em concurso público",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUlfOG1RMXdmYmx5OEJqMGk3bVQ1ZVlKbEZmZmg4Y01YOWxxa1dhZkJ1UFI2bHY2WUJEb2h2blBqa2xISExHNnE5U0h4WlFTc1dnd2dFSll4aFhVSzJ0eUxEMzhrNHZxNzB3Tm9aU2tkblhFLWVwWnRmTVpRTW56TFc0MjJkTDZXRDR3bFV2czJsa0tVcE85Z2EtcFRYMnYxRGVV?oc=5",
+      "fonte": "INSS",
+      "data": "2026-12-24T16:29:00+00:00"
+    },
     {
       "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHBnZTZ0ZlNJTlZMN3RjamQ2Q3FEejlKU1pFOHZCaGhZcVY1U3p6TVRtZWV6ZEtNbkVka05Ga1k4VWNFNFQyZEFna2FBNDdLcHh6QUFBeUVmRWZwWlNZeDVQdE1IbUVPSVNYbHhHcGdyNzJneUZwcU9zQ0UtZXltdGJQTUZyRk5pVlhPOWw4NF9yUkhpZ1kxTTFoUnlSUmJ3LUpNYnpjU1dlR1pk?oc=5",
@@ -46,10 +52,10 @@
       "data": "2026-12-23T20:16:00+00:00"
     },
     {
-      "titulo": "Duas pessoas são presas ao tentar sacar benefício fraudulento no Rio de Janeiro",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDFJVnBEd3FkSENYVExpaW9DX3pVcWRwSTk3cDVCakdCQWVXTk9RWkpyS2I5bjNNRmlVVGFvdjVrU084Tmo4TEJYd3Fkd3dzN1JFSjVFeTBzeTNrMDhmeTh4cGZIdDR5MjZnbWhwNEloSGxvak0ta09rT0FFYVVSZGNEMGVkal9KSloweEJiNXhoZGxIVHZjZlZ4VlBmQWVlNlRlT1U0UEwtcEZxbW5WRzdvU0lBc1VWejJ5YnpRQUFPSndocVk5WWhMMElTeVdUMkczc2hn?oc=5",
-      "fonte": "Ministério da Previdência Social",
-      "data": "2026-12-23T20:10:49+00:00"
+      "titulo": "INSS concede mais de 1 milhão de benefícios assistenciais em 2026",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1Y0dCTEEzNGNyRWlmRElHWWVReUdraGVYQjZfRHI4TjItb1FOZkhlZDB0OC1jZHdDdDB3MURRSmw5RUdRX1FpUm0wZEtuN3didEFBbzA3bGtoWUNVRkRjNWVZYzl6Ym5mSVhlVnUzWlkzS0s1NUtyUEJjOEg?oc=5",
+      "fonte": "INSS",
+      "data": "2026-12-23T18:28:00+00:00"
     },
     {
       "titulo": "Supremo garante aposentadoria diferenciada a mulheres da Polícia Civil de SP",
@@ -58,22 +64,16 @@
       "data": "2026-12-23T11:00:00+00:00"
     },
     {
+      "titulo": "Campanha “Aí eu vi vantagem” mostra que a proteção da Previdência Social vai além da aposentadoria",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWs3XzBrYmw0MURxaTdkLXZybHJwTjZ0X0hYNlNOdlMyaG94TjMyMmxQd2M3YjRndTdCaHdsS2lOZnRETWZMWk1NUFA1YjhaR2tQaGZKT2tZMGpET2RhdHB1VGJxdHhEUTBRUkkwY19YRDNLUUlqblNfWjlvREJwUVV6VERZYTBqSnhHdzNzcXJ5cDJMaEVGRWgyLVdzRGJZUG1sbkxQNm1OTDI0bHBIYWd2eExVTjJra0lRRm40SFZaMlBScUFDeFRPMnFlZW9kaEdXZmpuajNiNGZwQ2VmQVhoMjVtUnJNTDdwag?oc=5",
+      "fonte": "Governo Federal",
+      "data": "2026-12-22T19:03:00+00:00"
+    },
+    {
       "titulo": "Aí eu vi vantagem",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXR0ItbEdWM2FJSE5teEpwbk1wTld4dTRkbGoxUElqN0JXZ3FQaWJNcWJjOUdFeldrem11UnZGdi1iUVJhVGEyQ1RyYVljMjdjR2FDYm1rTHNsRjlWZ2tNVk95OExmd0NVZzlBV1hvRm9NU1AyV1JZeWZrci1fUQ?oc=5",
       "fonte": "Ministério da Previdência Social",
       "data": "2026-12-22T14:42:50+00:00"
-    },
-    {
-      "titulo": "Períodos de atuação em atividades de gestão e orientação podem contar para a aposentadoria de professores",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUjBWemRVWjhtT0ZKTG9fN3BNNlBxTFpBWjN3SjdPbnlEbXZWVmFhOWNWbXRFSWM3NXBZWDI2aWJZX1NXNHh3RW43UFhvQWdYM0NVLTlpb0JiNlQtSGc4NWZVeHcyQmFzeU1TVW5TYVFwNV9rMWVVOGRWd2lVdWZzRl9fdlpnZDA2WGNSQU9FSGxEX0I3YlBhUWRRUjJ6UnR1Ym0wTkZiaTZLUlV6NVpTX1JzQ01vMDA4Sjg3NWIzVldTcmxuQ01yWkt3NDMzeFc2SlFvVkRYdzdWTUlCZV81Tm5CMFdOSTJEZm43OXlBN1RXUQ?oc=5",
-      "fonte": "Senado Federal",
-      "data": "2026-12-21T21:00:00+00:00"
-    },
-    {
-      "titulo": "Nota de esclarecimento – É falsa a informação de que o INSS voltou a ter fila",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRWFyMXdKNHNKbXRCaUg1cWZVcXJyRkpvd002UTVLakV5R1JZQlE0dHhoR2ozRUVQQktpMjl0ZkoteTk3SzU2S3ZTLVBYZ2VibkVCS1VpSkhQeFVMeGlRQndsWjZueVNpcmdSN3ktV01NaGtCZEs4MEFlRjBQd3BGeHVRS3JFU2czNzhwbnFTWWwwVGM1X0JVWHZtbGx1UFZCclc5dG0yZGVuRlY3d1ZhR0E2OHcxc0JjWElYQ0VDUlVyVGkyYWFR?oc=5",
-      "fonte": "Governo Federal",
-      "data": "2026-12-21T18:58:38+00:00"
     }
   ]
 }
