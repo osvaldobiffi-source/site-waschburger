@@ -1,6 +1,12 @@
 {
-  "atualizado": "2026-12-31T16:53+00:00",
+  "atualizado": "2027-01-01T16:59+00:00",
   "tributario": [
+    {
+      "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTmdqb21LWVVjMXl0S3RSLWJWZVR3RXdFVk5ySWlHQlRSMi1VcXlOTUxBQXhzZVFLWmgtY0dDQl9yNzdGaUdYLVExa29oN2FVM1NWUGNFTlJHV3dKak1EdEdTMnRLYWpyN2xVMkFzWTY4c1Zta2ZxWHFrRlE0T1pRUDNyS3VjQjF5MklNcEcyUVA2a0o2MGs5a1JiN2xaMl9QWDlGUGY1WFRKWFMxcUxhRkN2N0pHRFRpTjhid1VZdWZJb3F1YU9fWk5NajI5RVNFbVdrMmc4cFk0dGJoMEJKVnBlS0xCbE8yNXdHYW1pSkVPdw?oc=5",
+      "fonte": "Governo Federal",
+      "data": "2026-12-31T13:31:03+00:00"
+    },
     {
       "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTmloVmRWLW9NVFEzdWR6UzgyUThzR2lXN0IyOEMyQkJPcE5Lb05YNzZ5NmQ4ZGs3SWFuYlFYU01ZeHVtR1ZDTGxkSFFuNEJXbVN4aUwyakttLWZMSlROSF9XQTlmNTd0NzdXa3kzaDVQZVNuSnEyejZ6N3hRS3ZRUFlTN2l0UGNZSzZMWlRWaFRFTnVaNDBMd3BYcGhTQmZLeE1KeWZKZDlzWTZfM2RWbncwYlQ2R3JHajNzaUdYbk8tYjlDSWJjZjhHWHlCUDBHVFlDWlJZRlktWUtMR1NpU2Z3SjgwRGJ6TmpRRHlJQ2dlN2xVM2k0VDhMMG9lRnA4M2hBWmN3TUF5dDA?oc=5",
@@ -12,12 +18,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS1Q5TGlZUElCZ3RiRGg2ZUhXTjI4RExzVjMxaTRVa0RTSjR5RWJjMG5MUUlrc2twUzB5bmYyODlZcFRDRmg0RUdTSF9pcG5VOTFpMjc4X0lXSm80ZDZYMV81Mi1ESXZWWVJoWmZRVWg3aEN1bk1McU1YSEhaZVRFcVFud1IzMm9KNUREZDBrSThQc1hCck5PYUhvMHVjV3QyMHFTb0ZmSmhaRGVLWC1fdlBIN3RFNjE0VHA4NlljZVotQnF1QU5wRmVFeWItMHNGclBfRzhQbUw5a2hSNy1maGVZVjVjOTZuaE1qSUpocWNWU0tGX3lNcllZbTRUbHlEdV9GM2lyUlQ0eDVsRjhJ?oc=5",
       "fonte": "Gov.br",
       "data": "2026-12-31T02:15:08+00:00"
-    },
-    {
-      "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVDEzbnBTa09FUk1EcC1id2dlOWhZUC05dHhLdzdJNGlKVmhYQTVWT2kwZU44YjVhMWpGZUQtN2hpSVN0WVdCNW5qVkpnMVNKTlNFdmVuUUhRalhzRWdqT0E2NmlHY2FxNDZuWEVqaTZpWFd0Q0owQWFSNWJ1dTZlQ1pYaFNqcmFXMFZhTFBpaVl5SVd4UUxzNjJTWFNDZmFNWGgtazNYNFZWWnJGT3F1SDdoUjl0UExUbEJ5aVJPaV8tZy1TZUZ6ZG1qdlVaLTNLT19EYXVXRVVtaF8tUVY5SjBlaG1MZjlYaUNka1ZlTXNyTVg4empFQjNhd3NZLW9lNDNpSGZGRGM3Tldx?oc=5",
-      "fonte": "Governo Federal",
-      "data": "2026-12-30T20:55:50+00:00"
     },
     {
       "titulo": "Copa Feminina de 2027 terá isenções de tributos federais",
@@ -32,13 +32,25 @@
       "data": "2026-12-30T19:08:11+00:00"
     },
     {
-      "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+      "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027 - CGIBS",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkJ6dFBKR3ZnVk11c3JMaWZrRzVXNEkzUkpRS0ZEdUJ5elNTTEVuS3hRYkE0Z1ljMjVDNmQxZ3BIRFdBUGp0blJIU05mVkxCdXBfZFpFRDNoNWlOTVlBTl9RZFBIUFVQZlJ3QmlJMldHdWhZS2xtYnhuTndrQXFtQzRlakQ0bl9EbkpwS1BfQjlkcGM0a3JXZXJnNGExNkltbFZORHFCTmtlWloxa3htaml4Nm1ZYndoZ3hWV29Xc1Q3UQ?oc=5",
       "fonte": "Comitê Gestor do IBS",
       "data": "2026-12-30T19:01:00+00:00"
     }
   ],
   "previdenciario": [
+    {
+      "titulo": "Vários benefícios do INSS seguem sem a exigência de biometria até 30 de junho de 2027",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbF9BVEpvcUViM0tqbS1nd3piQjZuQWx1MTlzQjB5QlVyMTUxeDZIR21rOVdvcnBtN2E4dHR4RVZwZGo3bHIzdFN3bXBQa1NYNGJ5Wk0xUkdQZThLOUE1UGFpZ1lxZUw5eVZfR3pVNEhkbVFsMG51MUlaSDBrOVBwSVJCZWh1RGpNREdPaExhdnhwallfSlFSRlhnUnZvcmdXLW5UeTBVem1uZExQRkNIamxfZXNxSXlUMTdiRS1PTlhSSk5HRjJVUGZ2Wm5RMXpRQ0llTXBhOF9fbm1JTkE?oc=5",
+      "fonte": "Gov.br",
+      "data": "2026-12-31T17:57:05+00:00"
+    },
+    {
+      "titulo": "Prazo para usar CNH e título de eleitor para pedir benefícios do INSS é ampliado até final de junho de 2027",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQUxPUVhJUWtDenlVMTRySHBRMUE2TTJhSGJfdUMtRVRzdU0tNE5hbU12U0RNVkJHY0hWelJ2YlVoV3VwOEZZcVNZZmFzM3I4WmQwRnlXS2RMSVV1MjZVYjVZYXRiRjZkcDV2UWVUdk1YZFhIMFNhMk94RDdGaFR3aGtBWXZNWHRZUVRmajZvcW1ST1VsVTNsWHpWZVd6bWxIUkp5c1JJa0g5cHJDLUtWampSbW90a3pTRVFsa3JJZHpoaU5GaFJWa3pBRmZRQVpuSWJ4ZVkyNkFaQjV0Mmdr?oc=5",
+      "fonte": "Governo Federal",
+      "data": "2026-12-31T15:32:00+00:00"
+    },
     {
       "titulo": "Áudio: Novo valor do salário mínimo influenciará benefícios sociais",
       "link": "https://www12.senado.leg.br/noticias/audios/2026/12/novo-valor-do-salario-minimo-influenciara-beneficios-sociais",
@@ -58,22 +70,10 @@
       "data": "2026-12-29T19:16:05+00:00"
     },
     {
-      "titulo": "Dia da Previdência Complementar será celebrado em 16 de abril",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRk1ZdTYwSFdSS0NHbmxKak1wZDhaTXdYRTJyNjMzdG9QLXVkbXduc1VhLWpXVms5MjZNLXZWbllLY1lLNGcxWFFfRGxtRlNHTnpTTE9PTGtBYXRIWmxOamJ3b21XYjhiOUlaRXNxanNaTTlMMHctTU9RaVlabnNxTVlxZEdEZmlFcE5RWEtYU0lNZXBPa29OcGV2dmduTktKZXlTajZZTHNJSWZjMHVtSDRQUTJ5T0laaWc?oc=5",
-      "fonte": "Agência Senado",
-      "data": "2026-12-29T15:38:07+00:00"
-    },
-    {
-      "titulo": "Aí eu vi vantagem",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXR0ItbEdWM2FJSE5teEpwbk1wTld4dTRkbGoxUElqN0JXZ3FQaWJNcWJjOUdFeldrem11UnZGdi1iUVJhVGEyQ1RyYVljMjdjR2FDYm1rTHNsRjlWZ2tNVk95OExmd0NVZzlBV1hvRm9NU1AyV1JZeWZrci1fUQ?oc=5",
-      "fonte": "Ministério da Previdência Social",
-      "data": "2026-12-22T14:42:50+00:00"
-    },
-    {
-      "titulo": "INSS tem novos benefícios para garantir mais proteção social",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVkwcDBSY1QxTzVpNWVCX1cyeDVoXzNMRmVCLVhFaE5UVUQ2dWFYaENZM2ZVLUFoYTNvaUVqSHVCdFRIbXlmbEFwMTVaTmVva2RqU0owbEoyck5rQjUzUGh2ZFRlWTM3R0NxVzdObGtNLVpwa0ZoMllCdnQwZC0taVBKejkwUEJzdHZYem12U29PQVRpQ3pPT2ZUc1BqUS10?oc=5",
+      "titulo": "INSS orienta sobre prova de vida e alerta para golpes",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbEdpWlpJQlN5c0ZFM04yQjRBUVZ3Q3NxbktKc3lndEtLNFJsWWJqSF93emhBT3RJLW5RcVA2bXFMSUxTM19TSXhnSzBmWEstQTRQWl9sMEh6bHB6WUp2RS1yMTZVakVkOEJuUWtCd2w2YXA1Y3pyMUxEQTQwWkVxVXlVWU9VUnRRbHQ4?oc=5",
       "fonte": "INSS",
-      "data": "2026-12-21T08:00:00+00:00"
+      "data": "2026-12-09T08:00:00+00:00"
     }
   ]
 }
